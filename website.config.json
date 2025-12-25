@@ -1,14 +1,16 @@
 {
   "site": {
-    "name": "Minimal Starter",
-    "tagline": "Your Creative Canvas",
-    "description": "A clean, minimal starter template providing the perfect foundation for your next project. Built with modern tools and ready for your creativity.",
+    "name": "BitFusion Labs",
+    "tagline": "Building Intelligent Software That Drives Your Business Forward",
+    "description": "We help startups, SMEs, and enterprises accelerate growth using scalable software, data science, AI automation, and actionable insights. Professional AI-driven software development agency in Pakistan.",
     "ogImage": "/og-image.png",
     "twitterHandle": "",
     "contact": {
-      "email": "contact@example.com",
-      "company": "Your Company",
-      "address": ""
+      "email": "contact@bitfusionlabs.com",
+      "company": "BitFusion Labs",
+      "address": "Pakistan",
+      "phone": "+92 XXX XXXXXXX",
+      "instagram": "https://www.instagram.com/bitfusionlabs"
     },
     "legal": {
       "privacyPolicy": "/privacy",
